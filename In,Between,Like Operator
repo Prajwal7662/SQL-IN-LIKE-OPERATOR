@@ -1,0 +1,31 @@
+##in operator
+
+use world;
+use sakila;
+
+select * from country
+where continent in ("Asia","Africa","Europe")
+order by name desc;
+
+##between operator
+
+select * from country
+where SurfaceArea between 40000 and 4500000000000
+order by name desc;
+
+
+##Like Operator
+
+use world;
+select * from city
+#where ID like 7;
+where name like "p%";
+
+select * from city 
+where name like "%S%";
+
+select * from city
+where Countrycode not like "%NLD%";
+
+select * from city
+where Countrycode  like "%NLD";
